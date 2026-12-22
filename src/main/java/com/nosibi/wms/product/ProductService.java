@@ -10,11 +10,6 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-
-import java.time.LocalDateTime;
-import java.util.NoSuchElementException;
-
-import static com.nosibi.wms.product.ProductStatus.*;
 import static com.nosibi.wms.product.ProductStatus.ACTIVE;
 
 @Service

@@ -3,7 +3,6 @@ package com.nosibi.wms.stockmovement.dto;
 import com.nosibi.wms.stockmovement.MovementType;
 import com.nosibi.wms.stockmovement.StockMovementStatus;
 import lombok.AllArgsConstructor;
-import lombok.Data;
 import lombok.Getter;
 
 import java.time.LocalDateTime;

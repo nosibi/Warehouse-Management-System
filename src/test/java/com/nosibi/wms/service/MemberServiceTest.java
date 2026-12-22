@@ -2,7 +2,6 @@ package com.nosibi.wms.service;
 
 import com.nosibi.wms.common.exception.AlreadyExistsException;
 import com.nosibi.wms.common.exception.InvalidRoleException;
-import com.nosibi.wms.common.exception.NotFoundException;
 import com.nosibi.wms.member.*;
 import com.nosibi.wms.member.dto.MemberRequest;
 import com.nosibi.wms.member.dto.MemberResponse;
@@ -12,7 +11,6 @@ import com.nosibi.wms.warehouse.*;
 import com.nosibi.wms.warehouse.dto.WarehouseRequest;
 import com.nosibi.wms.warehouse.dto.WarehouseResponse;
 import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -3,8 +3,6 @@ package com.nosibi.wms.service;
 import com.nosibi.wms.common.exception.AlreadyExistsException;
 import com.nosibi.wms.member.Member;
 import com.nosibi.wms.member.MemberRepository;
-import com.nosibi.wms.member.MemberRole;
-import com.nosibi.wms.member.MemberStatus;
 import com.nosibi.wms.product.Product;
 import com.nosibi.wms.product.ProductRepository;
 import com.nosibi.wms.product.ProductService;
@@ -20,13 +18,9 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
-import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.test.context.TestSecurityContextHolder;
 import org.springframework.security.test.context.support.WithMockUser;
 import org.springframework.test.context.ActiveProfiles;
-
-import java.util.List;
-
 import static com.nosibi.wms.member.MemberRole.*;
 import static com.nosibi.wms.member.MemberStatus.*;
 import static org.assertj.core.api.Assertions.*;

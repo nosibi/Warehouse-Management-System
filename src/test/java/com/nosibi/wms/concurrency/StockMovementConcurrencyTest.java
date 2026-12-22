@@ -8,7 +8,6 @@ import com.nosibi.wms.member.dto.MemberResponse;
 import com.nosibi.wms.product.ProductService;
 import com.nosibi.wms.product.dto.ProductRequest;
 import com.nosibi.wms.product.dto.ProductResponse;
-import com.nosibi.wms.stockmovement.MovementType;
 import com.nosibi.wms.stockmovement.StockMovementService;
 import com.nosibi.wms.stockmovement.dto.StockMovementRequest;
 import com.nosibi.wms.stockmovement.dto.StockMovementRequestItem;

@@ -16,7 +16,6 @@ import com.nosibi.wms.product.dto.ProductResponse;
 import com.nosibi.wms.stockmovement.StockMovementItemRepository;
 import com.nosibi.wms.stockmovement.StockMovementRepository;
 import com.nosibi.wms.stockmovement.StockMovementService;
-import com.nosibi.wms.stockmovement.StockMovementStatus;
 import com.nosibi.wms.stockmovement.dto.StockMovementRequest;
 import com.nosibi.wms.stockmovement.dto.StockMovementRequestItem;
 import com.nosibi.wms.stockmovement.dto.StockMovementResponse;

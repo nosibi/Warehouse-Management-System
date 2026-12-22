@@ -1,5 +1,5 @@
 package com.nosibi.wms.member;
 
 public enum MemberStatus {
-    APPROVED, PENDING, WITHDRAWN;
+    APPROVED, PENDING, WITHDRAWN
 }

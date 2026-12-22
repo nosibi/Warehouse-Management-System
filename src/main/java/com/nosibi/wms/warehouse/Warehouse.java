@@ -3,7 +3,6 @@ package com.nosibi.wms.warehouse;
 import com.nosibi.wms.common.BaseEntity;
 import com.nosibi.wms.inventory.Inventory;
 import com.nosibi.wms.stockmovement.StockMovement;
-import com.nosibi.wms.warehouse.dto.WarehouseRequest;
 import com.nosibi.wms.warehouse.dto.WarehouseResponse;
 import com.nosibi.wms.warehouse.dto.WarehouseUpdate;
 import jakarta.persistence.*;
