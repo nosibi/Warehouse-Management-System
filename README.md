@@ -1,5 +1,7 @@
 # WMS (Warehouse Management System)
 
+<img width="1920" height="902" alt="wms 홈화면" src="https://github.com/user-attachments/assets/a8a61e8a-0762-4769-a6b9-6120d9f2f9e8" />
+
 창고의 입고, 출고, 재고 및 재고 이동을 관리하는
 창고 관리 시스템입니다.
 
@@ -31,7 +33,7 @@
 
 - [요구사항 정의서](docs/requirement.md)
 - [핵심 업무 흐름](docs/business-flow.md)
-- [ERD](docs/erd.md)
+- [ERD](docs/images/wms-erd.png)
 - [API 명세](docs/api.md)
 
 ## Velog
