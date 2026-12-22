@@ -29,7 +29,7 @@
 
 ## 문서
 
-- [요구사항 정의서](docs/requirements.md)
+- [요구사항 정의서](docs/requirement.md)
 - [핵심 업무 흐름](docs/business-flow.md)
 - [ERD](docs/erd.md)
 - [API 명세](docs/api.md)
