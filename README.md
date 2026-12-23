@@ -26,7 +26,7 @@
 - Java 17
 - Spring Boot
 - Spring Data JPA
-- QueryDSL
+- Spring Security
 - MariaDB
 
 ## 문서
