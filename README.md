@@ -35,7 +35,6 @@
 - [요구사항 정의서](docs/requirement.md)
 - [핵심 업무 흐름](docs/business-flow.md)
 - [ERD](docs/images/wms-erd.png)
-- [API 명세](docs/api.md)
 
 ## Velog
 - https://velog.io/@nosibi/series/WMSWarehouse-Management-System
